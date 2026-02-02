@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Flagify - Text to Color Banner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Flagify</h1>
+    <p>Convert text into a color banner using customizable encoding rules.</p>
+
+    <button id="themeToggle" class="theme-btn">🌙</button>
+
+    <div class="controls">
+
+        <label>
+            Input Text:
+            <input id="inputText" type="text" placeholder="Enter text here">
+        </label>
+
+        <details class="debug">
+            <summary>Debug options</summary>
+
+            <div class="debug-grid">
+                <label>
+                    Case Handling:
+                    <select id="caseMode">
+                        <option value="lower">Force lowercase</option>
+                        <option value="upper">Force uppercase</option>
+                        <option value="preserve">Preserve original</option>
+                    </select>
+                </label>
+
+                <label>
+                    Skip punctuation:
+                    <input id="skipPunctuation" type="checkbox">
+                </label>
+
+                <label>
+                    Group size:
+                    <input id="groupSize" type="number" min="2" max="4" value="3">
+                </label>
+
+                <label>
+                    Padding character:
+                    <input id="padChar" type="text" maxlength="1" value="0">
+                </label>
+
+                <label>
+                    Use gradient:
+                    <input id="useGradient" type="checkbox">
+                </label>
+            </div>
+        </details>
+
+    </div>
+
+    <button id="generateBtn">Generate Banner</button>
+
+    <h2>Banner Preview</h2>
+    <div id="banner"></div>
+
+    <h2>Export</h2>
+    <div class="export-controls">
+        <label>
+            Format:
+            <select id="exportFormat">
+                <option value="png">PNG</option>
+                <option value="svg">SVG</option>
+            </select>
+        </label>
+
+        <label>
+            Ratio:
+            <select id="exportRatio">
+                <option value="2:3">2:3</option>
+                <option value="1:2">1:2</option>
+                <option value="1:1">1:1</option>
+            </select>
+        </label>
+
+        <button id="exportBtn">Export</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

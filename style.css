@@ -1,0 +1,62 @@
+body {
+    --bg: #ffffff;
+    --text: #000000;
+    background: var(--bg);
+    color: var(--text);
+}
+
+body.dark {
+    --bg: #111111;
+    --text: #eeeeee;
+}
+
+.theme-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+.controls {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+#banner {
+    display: flex;
+    height: 120px;
+    border: 1px solid #ccc;
+    background-size: cover;
+}
+
+.color-block {
+    flex: 1;
+}
+
+.debug-grid {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: 1fr 1fr;
+}
+
+.export-controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.export-controls label {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.9rem;
+}
+
+#exportBtn {
+    padding: 8px 16px;
+    cursor: pointer;
+}
